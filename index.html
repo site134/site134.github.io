@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ТелеРадиоДетали — розничный магазин электроники</title>
+<meta name="description" content="ТелеРадиоДетали — розничный магазин продажи всего для электроники: радиодетали, микросхемы, инструменты, пульты для телевизоров и кондиционеров. г. Волжский, ул. Мира 33.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2335302b'/%3E%3Crect x='12' y='16' width='40' height='26' rx='3' fill='none' stroke='%23a68a6d' stroke-width='3'/%3E%3Crect x='24' y='46' width='16' height='4' rx='2' fill='%23a68a6d'/%3E%3Ccircle cx='32' cy='29' r='4' fill='%23a68a6d'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #2b2622;        /* тёмно-коричневый фон */
+    --surface: #35302b;   /* карточки */
+    --surface-2: #3d3732;
+    --text: #d8d2ca;      /* серо-бежевый текст */
+    --muted: #9a928a;
+    --accent: #a68a6d;    /* приглушённый коричнево-серый акцент */
+    --border: #45403a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+  header { padding: 48px 20px 40px; text-align: center; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 2rem; font-weight: 600; letter-spacing: 1px; }
+  header p { color: var(--muted); margin-top: 8px; font-size: 1.05rem; }
+
+  nav { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+  nav ul { display: flex; justify-content: center; gap: 36px; list-style: none; padding: 14px; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--muted); font-size: .95rem; transition: color .2s; }
+  nav a:hover { color: var(--text); }
+
+  section { max-width: 1000px; margin: 56px auto; padding: 0 20px; }
+  h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: 24px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+
+  .about-text { color: var(--muted); max-width: 720px; font-weight: 550; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px; transition: border-color .2s; }
+  .card:hover { border-color: var(--accent); }
+  .card .icon { font-size: 1.6rem; margin-bottom: 12px; filter: grayscale(35%); }
+  .card h3 { font-size: 1.02rem; font-weight: 600; margin-bottom: 6px; }
+  .card p { font-size: .88rem; color: var(--muted); margin-bottom: 12px; }
+  .card .price { font-size: .95rem; color: var(--accent); }
+
+  .contacts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .contact-item { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; }
+  .contact-item h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
+
+  footer { text-align: center; padding: 28px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--border); margin-top: 60px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ТелеРадиоДетали</h1>
+  <p>Розничный магазин продажи всего для электроники</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">О магазине</a></li>
+    <li><a href="#catalog">Каталог</a></li>
+    <li><a href="#contacts">Контакты</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2>О магазине</h2>
+  <p class="about-text">«ТелеРадиоДетали» — розничный магазин для радиолюбителей, инженеров и всех, кому нужны комплектующие для электроники. Резисторы, конденсаторы, микросхемы, провода и инструменты — всё в наличии по честным ценам.</p>
+</section>
+
+<section id="catalog">
+  <h2>Каталог</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">⚡</div><h3>Резисторы</h3><p>Все номиналы, SMD и выводные, пакеты по 10–100 шт.</p><span class="price">от 1 ₽/шт</span></div>
+    <div class="card"><div class="icon">🔋</div><h3>Конденсаторы</h3><p>Керамические, электролитические, плёночные.</p><span class="price">от 2 ₽/шт</span></div>
+    <div class="card"><div class="icon">🔌</div><h3>Микросхемы</h3><p>NE555, LM317, K17-series и другие популярные позиции.</p><span class="price">от 15 ₽/шт</span></div>
+    <div class="card"><div class="icon">🧵</div><h3>Провода и кабели</h3><p>Монтажный провод, витая пара, разъёмы.</p><span class="price">от 5 ₽/м</span></div>
+    <div class="card"><div class="icon">💡</div><h3>Светодиоды и LED-ленты</h3><p>Разных цветов и мощностей.</p><span class="price">от 3 ₽/шт</span></div>
+    <div class="card"><div class="icon">🔧</div><h3>Инструменты</h3><p>Паяльники, пинцеты, мультиметры, припои.</p><span class="price">от 120 ₽</span></div>
+    <div class="card"><div class="icon">📻</div><h3>Радиодетали</h3><p>Транзисторы, диоды, катушки, кварцы.</p><span class="price">от 4 ₽/шт</span></div>
+    <div class="card"><div class="icon">🧩</div><h3>Платы и макеты</h3><p>Односторонние и двусторонние платы, breadboard-макеты.</p><span class="price">от 25 ₽</span></div>
+    <div class="card"><div class="icon">📺</div><h3>Пульты для телевизоров</h3><p>Пульты для всех моделей телевизоров, подбор по модели.</p><span class="price">от 250 ₽</span></div>
+    <div class="card"><div class="icon">❄</div><h3>Пульты для кондиционеров</h3><p>Пульты для всех моделей кондиционеров, оригинал и аналоги.</p><span class="price">от 350 ₽</span></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <div class="contacts-grid">
+    <div class="contact-item"><h3>Адрес</h3><p>г. Волжский, улица Мира 33 (Вход через арку)</p></div>
+    <div class="contact-item"><h3>Телефон</h3><p>+7 (905) 062-80-38</p></div>
+    <div class="contact-item"><h3>Режим работы</h3><p>Пн-Сб: 9:00-17:30</p></div>
+  </div>
+</section>
+
+<footer>© 2026 ТелеРадиоДетали. Все права защищены.</footer>
+
+</body>
+</html>
